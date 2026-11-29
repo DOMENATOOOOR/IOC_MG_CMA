@@ -1,4 +1,4 @@
-#!../../bin/darwin-aarch64/CMA
+#!../../bin/linux-x86_64/CMA
 
 #- SPDX-FileCopyrightText: 2003 Argonne National Laboratory
 #-
@@ -10,10 +10,6 @@
 < envPaths
 
 cd "${TOP}"
-
-epicsEnvSet("EPICS_CA_ADDR_LIST", "127.0.0.1")
-epicsEnvSet("EPICS_CA_AUTO_ADDR_LIST", "NO")
-epicsEnvSet("EPICS_CAS_INTF_ADDR_LIST", "127.0.0.1")
 
 ## Register all support components
 dbLoadDatabase "dbd/CMA.dbd"

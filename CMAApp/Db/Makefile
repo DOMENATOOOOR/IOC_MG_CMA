@@ -14,7 +14,6 @@ include $(TOP)/configure/CONFIG
 #DB += xxx.db
 DB += coils.db
 DB += records.db
-DB += sim_server.db
 #----------------------------------------------------
 # If <anyname>.db template is not named <anyname>*.template add
 # <anyname>_template = <templatename>
