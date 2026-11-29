@@ -1,34 +1,23 @@
-record(ai, "$(P)$(n_seq):CMA$(n_mag):CX-Ipoi:Mea"){
-	
-}
-
-record(ai, "$(P)$(n_seq):CMA$(n_mag):CY-Ipoi:Mea"){
-
-}
+record(ai, "$(P)$(n_seq):CMA$(n_mag):CX-Ipoi:Mea"){}
+record(ai, "$(P)$(n_seq):CMA$(n_mag):CY-Ipoi:Mea"){}
 
 record(aSub, "$(P)$(n_seq):CMA$(n_mag):CalcMeaFromCoils"){
-	
-	field(INAM, "converting_from_coils_init")
-	field(SNAM, "converting_from_coils_process")
+	field(INAM, "converting_mea_init")
+	field(SNAM, "converting_mea_process")
 
 	field(INPA, "$(P)$(n_seq):CMA$(n_mag):CCL1-Ipoi:Mea CP")
 	field(FTA, "DOUBLE")
-
 	field(INPB, "$(P)$(n_seq):CMA$(n_mag):CCL2-Ipoi:Mea CP")
 	field(FTB, "DOUBLE")
-	
 	field(INPC, "$(P)$(n_seq):CMA$(n_mag):CX-Ipoi:Mea NPP")
-	field(FTC,  "DOUBLE")
-
+	field(FTC, "DOUBLE")
 	field(INPD, "$(P)$(n_seq):CMA$(n_mag):CY-Ipoi:Mea NPP")
-	field(FTD,  "DOUBLE")
+	field(FTD, "DOUBLE")
 
 	field(OUTA, "$(P)$(n_seq):CMA$(n_mag):CX-Ipoi:Mea PP")
 	field(FTVA, "DOUBLE")
-
 	field(OUTB, "$(P)$(n_seq):CMA$(n_mag):CY-Ipoi:Mea PP")
 	field(FTVB, "DOUBLE")
-
 }
 
 record(ao, "$(P)$(n_seq):CMA$(n_mag):CX-Iact:Set"){
@@ -40,53 +29,39 @@ record(ao, "$(P)$(n_seq):CMA$(n_mag):CY-Iact:Set"){
 }
 
 record(aSub, "$(P)$(n_seq):CMA$(n_mag):CalcSetFromCoils"){
-
 	field(INAM, "converting_from_coils_init")
-        field(SNAM, "converting_from_coils_process") 
+	field(SNAM, "converting_from_coils_process") 
  
-        field(INPA, "$(P)$(n_seq):CMA$(n_mag):CCL1-Iact:Set CP")
-        field(FTA, "DOUBLE")
-
-        field(INPB, "$(P)$(n_seq):CMA$(n_mag):CCL2-Iact:Set CP")
-        field(FTB, "DOUBLE")
-
+	field(INPA, "$(P)$(n_seq):CMA$(n_mag):CCL1-Iact:Set CP")
+	field(FTA, "DOUBLE")
+	field(INPB, "$(P)$(n_seq):CMA$(n_mag):CCL2-Iact:Set CP")
+	field(FTB, "DOUBLE")
 	field(INPC, "$(P)$(n_seq):CMA$(n_mag):CX-Iact:Set NPP")
-	field(FTC,  "DOUBLE")
-
+	field(FTC, "DOUBLE")
 	field(INPD, "$(P)$(n_seq):CMA$(n_mag):CY-Iact:Set NPP")
-	field(FTD,  "DOUBLE")
+	field(FTD, "DOUBLE")
 
-        field(OUTA, "$(P)$(n_seq):CMA$(n_mag):CX-Iact:Set NPP")
-        field(FTVA, "DOUBLE")
-
-        field(OUTB, "$(P)$(n_seq):CMA$(n_mag):CY-Iact:Set NPP")
-        field(FTVB, "DOUBLE")
-	
+	field(OUTA, "$(P)$(n_seq):CMA$(n_mag):CX-Iact:Set PP")
+	field(FTVA, "DOUBLE")
+	field(OUTB, "$(P)$(n_seq):CMA$(n_mag):CY-Iact:Set PP")
+	field(FTVB, "DOUBLE")
 }
 
-
-
 record(aSub, "$(P)$(n_seq):CMA$(n_mag):CalcCoilsFromSet"){
-        
-        field(INAM, "converting_to_coils_init")
-        field(SNAM, "converting_to_coils_process")
+	field(INAM, "converting_to_coils_init")
+	field(SNAM, "converting_to_coils_process")
 
 	field(INPA, "$(P)$(n_seq):CMA$(n_mag):CX-Iact:Set NPP")
-        field(FTA, "DOUBLE")
-        
-        field(INPB, "$(P)$(n_seq):CMA$(n_mag):CY-Iact:Set NPP")
-        field(FTB, "DOUBLE")
-        
-        field(OUTA, "$(P)$(n_seq):CMA$(n_mag):CCL1-Iact:Set CA") 
-        field(FTVA, "DOUBLE")
-        
-        field(OUTB, "$(P)$(n_seq):CMA$(n_mag):CCL2-Iact:Set CA")
-        field(FTVB, "DOUBLE")
-	
-	field(OUTC, "$(P)$(n_seq):CMA$(n_mag):CX-Iact:Set NPP")
-	field(FTVC, "DOUBLE")
+	field(FTA, "DOUBLE")
+	field(INPB, "$(P)$(n_seq):CMA$(n_mag):CY-Iact:Set NPP")
+	field(FTB, "DOUBLE")
+	field(INPC, "$(P)$(n_seq):CMA$(n_mag):CCL1-Iact:Set NPP")
+	field(FTC, "DOUBLE")
+	field(INPD, "$(P)$(n_seq):CMA$(n_mag):CCL2-Iact:Set NPP")
+	field(FTD, "DOUBLE")
 
-	field(OUTD, "$(P)$(n_seq):CMA$(n_mag):CY-Iact:Set NPP")
-        field(FTVD, "DOUBLE")
-	
+	field(OUTA, "$(P)$(n_seq):CMA$(n_mag):CCL1-Iact:Set CA") 
+	field(FTVA, "DOUBLE")
+	field(OUTB, "$(P)$(n_seq):CMA$(n_mag):CCL2-Iact:Set CA")
+	field(FTVB, "DOUBLE")
 }
