@@ -55,10 +55,6 @@ record(aSub, "$(P)$(n_seq):CMA$(n_mag):CalcCoilsFromSet"){
 	field(FTA, "DOUBLE")
 	field(INPB, "$(P)$(n_seq):CMA$(n_mag):CY-Iact:Set NPP")
 	field(FTB, "DOUBLE")
-	field(INPC, "$(P)$(n_seq):CMA$(n_mag):CCL1-Iact:Set NPP")
-	field(FTC, "DOUBLE")
-	field(INPD, "$(P)$(n_seq):CMA$(n_mag):CCL2-Iact:Set NPP")
-	field(FTD, "DOUBLE")
 
 	field(OUTA, "$(P)$(n_seq):CMA$(n_mag):CCL1-Iact:Set CA") 
 	field(FTVA, "DOUBLE")
